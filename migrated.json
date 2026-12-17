@@ -1,0 +1,25 @@
+[
+  {
+    "title": "AI in Audit",
+    "slug": "ai-in-audit",
+    "metadata": {
+      "owner": "Demand Gen",
+      "tags": [
+        "ai",
+        "audit"
+      ]
+    },
+    "body": "<h1>AI in Audit</h1><img alt=\"TODO: descriptive alt text\" src='a.png'>"
+  },
+  {
+    "title": "Tax Update 2026",
+    "slug": "tax-update-2026",
+    "metadata": {
+      "owner": "Demand Gen",
+      "tags": [
+        "tax"
+      ]
+    },
+    "body": "<h1>Tax</h1><p>Hello</p>"
+  }
+]

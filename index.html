@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>GTM Content Template</title>
+<style>body{font-family:Arial} .card{border:1px solid #ccc;padding:12px}</style></head>
+<body><h1>Trusted Content Collection</h1><input id="q" placeholder="Filter content">
+<div id="list"></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+// jQuery web-publishing template: render cards, live filter, metadata toggle
+const pages=[{title:"AI in Audit",tags:["ai","audit"]},{title:"Tax Update 2026",tags:["tax"]}];
+function render(items){ $("#list").empty(); items.forEach(p=>{
+  $("<div class='card'>").append($("<h2>").text(p.title))
+    .append($("<p class='meta'>").text(p.tags.join(", "))).appendTo("#list"); }); }
+$("#q").on("input",function(){ const q=$(this).val().toLowerCase();
+  render(pages.filter(p=>p.title.toLowerCase().includes(q))); });
+render(pages);
+</script></body></html>
